@@ -150,6 +150,14 @@ OMP_NUM_THREADS=8 torchrun --nproc-per-node 8 pretrain.py data_path=data/maze-30
 
 *Runtime:* ~1 hour
 
+Lean Navigator:
+
+``` bash
+OMP_NUM_THREADS=8 uv run torchrun --nproc-per-node 8 pretrain.py data_path=data/lean-next-tactic epochs=20 eval_interval=1 lr=1e-4 puzzle_emb_lr=1e-4 weight_decay=1.0 puzzle_emb_weight_decay=1.0 global_batch_size=384
+```
+
+*Runtime:* TBD
+
 ### Full Sudoku-Hard
 
 ```bash
