@@ -520,7 +520,7 @@ def launch(hydra_config: DictConfig):
     # Progress bar and logger
     progress_bar = None
     if RANK == 0:
-        progress_bar = tqdm.tqdm(total=train_state.total_steps)
+        progress_bar = tqdm.tqdm(total=train_state.total_steps, ncols=120)
 
         # Log the number of parameters as text
         num_params = sum(x.numel() for x in train_state.model.parameters())
